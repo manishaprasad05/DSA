@@ -1,6 +1,6 @@
 # Singly Linked List
 # Node: data, next, head
-
+#only insert & display
 class Node:
     def __init__(self, data):
         self.data = data
